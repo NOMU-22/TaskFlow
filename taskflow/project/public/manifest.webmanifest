@@ -1,0 +1,12 @@
+{
+  "name": "TaskFlow — Premium Task Management",
+  "short_name": "TaskFlow",
+  "description": "A premium full-stack task manager with kanban, recurring tasks, reminders, pomodoro, and analytics.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1c66f5",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
